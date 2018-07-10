@@ -9,7 +9,8 @@
 
 > * _bardzo często_
 
-
+**Dobry, dokładny opis fabryki znajdziesz tutaj**
+> * _https://www.p-programowanie.pl/wzorce-projektowe/fabryka-abstrakcyjna/_
 
 
 
