@@ -2,12 +2,12 @@
 
 **Definicja internetowa**
 
->_Zwalnia klienta z obowiązku "znajomości" konkretnej klasy, której instancja ma być stworzona._
->_Dzięki fabryce otrzymujemy interfejs, służący do generowania różnych obiektów, które go spełniają._
+> * _Zwalnia klienta z obowiązku "znajomości" konkretnej klasy, której instancja ma być stworzona._
+> * _Dzięki fabryce otrzymujemy interfejs, służący do generowania różnych obiektów, które go spełniają._
 
 **Używany**
 
->_bardzo często_
+> * _bardzo często_
 
 
 
