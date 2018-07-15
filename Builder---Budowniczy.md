@@ -1,7 +1,7 @@
 ## Definicja
 Builder służy do oddzielania konstrukcji złożonego obiektu od jego reprezantacji.
 Dzięki temu taki sam proces konstukcji może tworzyć różne reprezentacje.
-Generalnie największymi zaletami zworca jest ukrycie budowy złożonego kilku elementowego obiektu oraz gwarancja, że przed końcem jego budowania żadna inna metoda go nie użyje.
+Generalnie największymi zaletami wzorca jest ukrycie budowy złożonego, kilku elementowego obiektu oraz gwarancja, że przed końcem jego budowania żadna inna metoda go nie użyje.
 
 ## UML
 ![](http://www.dofactory.com/images/diagrams/net/builder.gif)
