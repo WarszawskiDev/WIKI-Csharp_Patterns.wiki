@@ -34,4 +34,4 @@ Generalnie największymi zaletami wzorca jest ukrycie budowy złożonego, kilku 
 Jednak kluczową różnicą budowniczego jest to, że używamy go, gdy musimy stworzyć obiekt, którego budowa składa się z wielu etapów.
 
 ## Źródła
-http://www.dofactory.com/net/builder-design-pattern
+> http://www.dofactory.com/net/builder-design-pattern
