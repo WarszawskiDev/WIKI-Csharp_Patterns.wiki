@@ -22,4 +22,4 @@ Generalnie największymi zaletami zworca jest ukrycie budowy złożonego kilku e
 > * Chcesz zadbać o to by inni zawsze korzystali z obiektu w pełni stworzonego
 
 ## Używany
-> średni często
+> średnio często
