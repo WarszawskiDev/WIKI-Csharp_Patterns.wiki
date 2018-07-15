@@ -1,3 +1,6 @@
+## Rodzaj
+> Wzorce wytwórcze
+
 ## Definicja
 Builder służy do oddzielania konstrukcji złożonego obiektu od jego reprezantacji.
 Dzięki temu taki sam proces konstukcji może tworzyć różne reprezentacje.
