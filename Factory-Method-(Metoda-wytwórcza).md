@@ -1,0 +1,25 @@
+## Definicja
+> * Jest to wzorzec pozwalający na tworzenie obiektów. Pozwala klasie wytwórcy zadecydować, instancja którego obiektu ma być utworzona
+> * Przenosi tworzenie instancji do podklas
+
+## UML
+![](http://www.dofactory.com/images/diagrams/net/factory.gif)
+
+## Opis diagramu
+> **Product** - klasa abstrakcyjna, tworzy interfejs produktu, który metoda wytwórcza tworzy
+> **Concrete Prodyct** - klasa reprezentująca gotowy obiekt, który będzie wytwarzany. Dziedziczy po klasie abstrakcyjnej **Product**
+> **Creator** - Klasa abstrakcyjna posiadająca metodę, abstrakcyjną (FactoryMethod) do tworzenia i zwracania obiektu zaraz po utworzeniu. Może również zawierać metodę (FactoryMethod), która posiada definicję tworzenie i zwracania domyślnego obiektu.
+> **ConcreteCreator** - dziedziczy po klasie abstrakcyjnej **Creator**, nadpisuje (FactoryMethod) do zwracania konkretengo obiektu.
+
+## Przykłady zastosowania
+> Metoda do tworzenia książek. Dodaje w zależności od Creatora różne strony do każdej książki. Każda książka może mieć różne typy stron w różnej ilości
+
+## Kiedy stosować?
+
+
+## Używany
+Bardzo często
+
+## Róznica pomiędzy builderem?
+> * Builder zawsze wywołuje te same metody do tworzenie obiektu. Klasa **Buildera** definiuje jakie metody ma zawierać każdy z konkretnych budowniczych, tyle, że mogą się one róznić. Metoda wytwórcza zawiera po prostu jedną metodę, a co ta metoda zawiera nikogo nie obchodzi. Ma zwracać jeden typ obiektu i tyle.
+> * W budowniczym mamy oddzielna metodę finalną do zwracania obiektu po wywołaniu metody budującej. W metodzie wytwórczej obiekt zwracany jest bezpośrednio z metody wytwórczej.
