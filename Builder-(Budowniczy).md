@@ -32,3 +32,6 @@ Generalnie największymi zaletami wzorca jest ukrycie budowy złożonego, kilku 
 ## Podobne wzorce
 > Budowniczy jest bardzo podobny do fabryki abstrakcyjnej.
 Jednak kluczową różnicą budowniczego jest to, że używamy go, gdy musimy stworzyć obiekt, którego budowa składa się z wielu etapów.
+
+## Źródła
+http://www.dofactory.com/net/builder-design-pattern
