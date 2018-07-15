@@ -29,3 +29,6 @@ Bardzo często
 > * W budowniczym mamy oddzielna metodę finalną do zwracania obiektu po wywołaniu metody budującej. W metodzie wytwórczej obiekt zwracany jest bezpośrednio z metody wytwórczej.
 > * Factory method jest często określany jako prostsza wersja budowniczego.
 > * Jak chcemy po prostu stworzyć obiekt, to stosujemy factory method, a jak chcemy stworzyć obiekt krok po kroku, to stosujemy budowniczego.
+
+## Źródła
+http://www.dofactory.com/net/factory-method-design-pattern
