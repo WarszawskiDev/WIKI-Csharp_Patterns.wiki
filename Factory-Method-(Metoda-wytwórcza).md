@@ -31,4 +31,4 @@ Bardzo często
 > * Jak chcemy po prostu stworzyć obiekt, to stosujemy factory method, a jak chcemy stworzyć obiekt krok po kroku, to stosujemy budowniczego.
 
 ## Źródła
-http://www.dofactory.com/net/factory-method-design-pattern
+> http://www.dofactory.com/net/factory-method-design-pattern
