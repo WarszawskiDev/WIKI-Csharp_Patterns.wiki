@@ -7,7 +7,7 @@
 
 ## Opis diagramu
 > * **Product** - klasa abstrakcyjna, tworzy interfejs produktu, który metoda wytwórcza tworzy
-> * **Concrete Prodyct** - klasa reprezentująca gotowy obiekt, który będzie wytwarzany. Dziedziczy po klasie abstrakcyjnej **Product**
+> * **Concrete Product** - klasa reprezentująca gotowy obiekt, który będzie wytwarzany. Dziedziczy po klasie abstrakcyjnej **Product**
 > * **Creator** - Klasa abstrakcyjna posiadająca metodę, abstrakcyjną (FactoryMethod) do tworzenia i zwracania obiektu zaraz po utworzeniu. Może również zawierać metodę (FactoryMethod), która posiada definicję tworzenie i zwracania domyślnego obiektu.
 > * **ConcreteCreator** - dziedziczy po klasie abstrakcyjnej **Creator**, nadpisuje (FactoryMethod) do zwracania konkretengo obiektu.
 
