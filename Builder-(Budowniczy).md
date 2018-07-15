@@ -20,6 +20,8 @@ Generalnie największymi zaletami wzorca jest ukrycie budowy złożonego, kilku 
 > * Chcesz tworzyć implementację zawsze w wyznaczonej kolejności (wywoływanie metod zawsze odbywa się w takiej samej kolejności)
 > * Chcesz być pewien, że obiekt, którego tworzenie jest skomplikowane, skłąda się z wielu czynności, zawsze zostanie stworzony poprawnie
 > * Chcesz zadbać o to by inni zawsze korzystali z obiektu w pełni stworzonego
+> * Gdy chcemy tworzyć różniące się od siebie instancje. Np różne typy auta marki honda, gdzie honda to klasa dziedzicząca po car.
+> * Generalnie budowniczy jest do takie tworzenia obiektu kawałek po kawałku.
 
 ## Używany
 > średnio często
