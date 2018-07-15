@@ -6,13 +6,13 @@
 ![](http://www.dofactory.com/images/diagrams/net/factory.gif)
 
 ## Opis diagramu
-> **Product** - klasa abstrakcyjna, tworzy interfejs produktu, który metoda wytwórcza tworzy
-> **Concrete Prodyct** - klasa reprezentująca gotowy obiekt, który będzie wytwarzany. Dziedziczy po klasie abstrakcyjnej **Product**
-> **Creator** - Klasa abstrakcyjna posiadająca metodę, abstrakcyjną (FactoryMethod) do tworzenia i zwracania obiektu zaraz po utworzeniu. Może również zawierać metodę (FactoryMethod), która posiada definicję tworzenie i zwracania domyślnego obiektu.
-> **ConcreteCreator** - dziedziczy po klasie abstrakcyjnej **Creator**, nadpisuje (FactoryMethod) do zwracania konkretengo obiektu.
+> * **Product** - klasa abstrakcyjna, tworzy interfejs produktu, który metoda wytwórcza tworzy
+> * **Concrete Prodyct** - klasa reprezentująca gotowy obiekt, który będzie wytwarzany. Dziedziczy po klasie abstrakcyjnej **Product**
+> * **Creator** - Klasa abstrakcyjna posiadająca metodę, abstrakcyjną (FactoryMethod) do tworzenia i zwracania obiektu zaraz po utworzeniu. Może również zawierać metodę (FactoryMethod), która posiada definicję tworzenie i zwracania domyślnego obiektu.
+> * **ConcreteCreator** - dziedziczy po klasie abstrakcyjnej **Creator**, nadpisuje (FactoryMethod) do zwracania konkretengo obiektu.
 
 ## Przykłady zastosowania
-> Metoda do tworzenia książek. Dodaje w zależności od Creatora różne strony do każdej książki. Każda książka może mieć różne typy stron w różnej ilości
+> * Metoda do tworzenia książek. Dodaje w zależności od Creatora różne strony do każdej książki. Każda książka może mieć różne typy stron w różnej ilości
 
 ## Kiedy stosować?
 
