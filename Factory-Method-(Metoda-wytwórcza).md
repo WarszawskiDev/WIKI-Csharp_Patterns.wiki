@@ -1,3 +1,6 @@
+## Rodzaj
+> Wzorce wytwórcze
+
 ## Definicja
 > * Jest to wzorzec pozwalający na tworzenie obiektów. Pozwala klasie wytwórcy zadecydować, instancja którego obiektu ma być utworzona
 > * Przenosi tworzenie instancji do podklas
