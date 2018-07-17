@@ -8,6 +8,7 @@
 > * Adapter jest wzorcem, który pozwala współpracować klasom, które są niekompatybilne
 > * Przekształca interfejs jednej klasy na interfejs drugiej
 > * Opakowuje istniejący interfejs w nowy
+> * Adapter pattern is to make one or more classes' interfaces look the same as that of a particular clas
 
 ## UML
 **obiektowy**
