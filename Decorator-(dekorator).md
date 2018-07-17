@@ -12,10 +12,10 @@
 
 
 ## Opis diagramu
-> **Component** - Definiuje interfejs funckjonalności, które mogą być dynamicznie dodawane do obiektów
-> **ConcreteComponent** - Definiuje konkrenty obiekt, który może być dekorowany
-> **Decorator** - trzyma referencję do dekorowanego obiektu(protected), posiada metodę, do podmieniania dekorowanego obiektu, posiada metodę do wywoływania bazowej funkcji dekorowanego obiektu z możliwością dalszego przeslaniania
-> **ConcreteDecorator** dziedziczy po dekoratorze, konkretnie implementuje docelową dekorację obiektu
+> * **Component** - Definiuje interfejs funckjonalności, które mogą być dynamicznie dodawane do obiektów
+> * **ConcreteComponent** - Definiuje konkrenty obiekt, który może być dekorowany
+> * **Decorator** - trzyma referencję do dekorowanego obiektu(protected), posiada metodę, do podmieniania dekorowanego obiektu, posiada metodę do wywoływania bazowej funkcji dekorowanego obiektu z możliwością dalszego przeslaniania
+> * **ConcreteDecorator** dziedziczy po dekoratorze, konkretnie implementuje docelową dekorację obiektu
 
 
 ## Przykłady zastosowania
