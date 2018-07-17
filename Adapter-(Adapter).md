@@ -22,7 +22,7 @@
 > **Adaptee** - Definiuje to co wymaga adaptacji.
 > **Client** - reprezentuje to, co będzie współpracowało z obiektem typu **target**
 
-## Opis diagramu klasoweg
+## Opis diagramu klasowego
 --
 
 ## Konsekwencje stosowania klasowego
