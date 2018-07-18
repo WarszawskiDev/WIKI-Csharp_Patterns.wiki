@@ -10,29 +10,29 @@
 
 ### Wzorce kreacyjne
 > * **[Budowniczy/Builder](https://github.com/WarszawskiDev/Csharp_Patterns/wiki/Builder-(Budowniczy))** (obiektowy)
-> * **[https://github.com/WarszawskiDev/Csharp_Patterns/wiki/Abstract-Factory-(Fabryka-abstrakcyjna)---TO-DO](Fabryka Abstrakcyjna/Abstract factory)** (obiektowy)
+> * **[Fabryka Abstrakcyjna/Abstract factory](https://github.com/WarszawskiDev/Csharp_Patterns/wiki/Abstract-Factory-(Fabryka-abstrakcyjna)---TO-DO)** (obiektowy)
 > * **[Factory Method/Metoda wytwórcza](https://github.com/WarszawskiDev/Csharp_Patterns/wiki/Factory-Method-(Metoda-wytw%C3%B3rcza))** (obiektowy)
 > * **[Prototype/Prototyp](https://github.com/WarszawskiDev/Csharp_Patterns/wiki/Prototype-(Prototyp))** (obiektowy)
 > * **[Singleton](https://github.com/WarszawskiDev/Csharp_Patterns/wiki/Singleton-(Singleton))** (obiektowy)
 
 ### Wzorce strukturalne
-> * **Adapter** (klasowy oraz obiektowy)
-> * **Dekorator** (obiektowy)
-> * **Fasada** (obiektowy)
-> * **Kompozyt** (obiektowy)
-> * **Most** (obiektowy)
-> * **Pełnomocnik** (obiektowy)
-> * **Pyłek** (obiektowy)
+> * **[Adapter](https://github.com/WarszawskiDev/Csharp_Patterns/wiki/Adapter-(Adapter))** (klasowy oraz obiektowy)
+> * **[Decorator/Dekorator](https://github.com/WarszawskiDev/Csharp_Patterns/wiki/Decorator-(dekorator))** (obiektowy)
+> * **[Fasada](https://github.com/WarszawskiDev/Csharp_Patterns/wiki/Facade-(Fasada))** (obiektowy)
+> * **[Composite/Kompozyt](https://github.com/WarszawskiDev/Csharp_Patterns/wiki/Composite-(Kompozyt))** (obiektowy)
+> * **[Bridge/Most](https://github.com/WarszawskiDev/Csharp_Patterns/wiki/Bridge--(Most))** (obiektowy)
+> * **[Proxy/Pełnomocnik](https://github.com/WarszawskiDev/Csharp_Patterns/wiki/Proxy-(Pe%C5%82nomocnik))** (obiektowy)
+> * **[Flyweight/Pyłek](https://github.com/WarszawskiDev/Csharp_Patterns/wiki/Py%C5%82ek-(flyweight))** (obiektowy)
 
 ### Wzorce czynnościowe/operacyjne
-> * **Łańcuch zobowiązań** (obiektowy
-> * **Polecenie** (obiektowy
-> * **Interpreter** (obiektowy
-> * **Iterator** (obiektowy
-> * **Mediator** (obiektowy
-> * **Pamiątka/Memento** (obiektowy
-> * **Metoda szablonowa** (obiektowy
-> * **Obserwator** (obiektowy
-> * **Stan** (obiektowy
-> * **Strategia** (obiektowy
-> * **Visitor** (obiektowy
+> * **[Chain of Responsibility/Łańcuch zobowiązań](https://github.com/WarszawskiDev/Csharp_Patterns/wiki/Chain-of-Responsibility-(%C5%81a%C5%84cuch-zobowi%C4%85za%C5%84))** (obiektowy)
+> * **[Command/Polecenie](https://github.com/WarszawskiDev/Csharp_Patterns/wiki/Command---(Polecenie)---TO-DO)** (obiektowy)
+> * **[Interpreter](https://github.com/WarszawskiDev/Csharp_Patterns/wiki/Interpreter-(Interpreter)-TO-DO)** (klasowy)
+> * **[Iterator](https://github.com/WarszawskiDev/Csharp_Patterns/wiki/Iterator-(Iterator))** (obiektowy)
+> * **[Mediator](https://github.com/WarszawskiDev/Csharp_Patterns/wiki/Mediator-(Mediator))** (obiektowy)
+> * **[Memento/Pamiątka](https://github.com/WarszawskiDev/Csharp_Patterns/wiki/Memento-(Pami%C4%85tka))** (obiektowy)
+> * **[Factory method/Metoda szablonowa](https://github.com/WarszawskiDev/Csharp_Patterns/wiki/Factory-Method-(Metoda-wytw%C3%B3rcza))** (klasowy)
+> * **[Observer/Obserwator](https://github.com/WarszawskiDev/Csharp_Patterns/wiki/Observer-(Obserwator))** (obiektowy)
+> * **[State/Stan](https://github.com/WarszawskiDev/Csharp_Patterns/wiki/State-(Stan))** (obiektowy)
+> * **[Strategy/Strategia](https://github.com/WarszawskiDev/Csharp_Patterns/wiki/Strategy-(Strategia))** (obiektowy)
+> * **[Visitor/Wizytator](https://github.com/WarszawskiDev/Csharp_Patterns/wiki/Visitor-(Odwiedzaj%C4%85cy-wizytor)-TO-DO)** (obiektowy)
