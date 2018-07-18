@@ -24,3 +24,7 @@ Tworz mechanizm współdzielenia obiektu o niewielkim rozmiarze przez system. Ch
 ## Źródła
 > * https://www.dofactory.com/net/flyweight-design-pattern
 > * https://pl.wikipedia.org/wiki/Py%C5%82ek_(wzorzec_projektowy)
+
+## Różnice
+> * W pewnym sensie jest odwrotnością fasady, bo pyłęk pokazuje jak stworzyć mnóstwo małych obiektów składających się na jeden, lub kilka(-naście, -dziesiąt) większych, a fasada pokazuje jak utworzyć jeden reprezentujący cały złożony system.
+> * Kompozyt jest często używany wraz z Pyłkiem, by zaimplementować współdzielone liście w strukturze drzewa
