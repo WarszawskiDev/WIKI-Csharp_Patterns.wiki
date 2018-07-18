@@ -1,4 +1,6 @@
 ## Podział wzorców projektowych
+***
+
 > * **Creational** (kreacyjne/konstrukcyjne) - opisujące proces tworzenia nowych obiektów; ich zadaniem jest tworzenie, inicjalizacja oraz konfiguracja obiektów, klas oraz innych typów danych
 > * **Structural** (strukturalne) - opisujące statyczne związki pomiędzy klasami
 > * **Behavioral** (czynnościowe/behavioralne/operacyjne) - opisujące dynamiczne związki pomiędzy obiektami
