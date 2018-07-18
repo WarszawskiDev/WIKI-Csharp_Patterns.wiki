@@ -6,7 +6,7 @@ Wzorzec strukturalny
 
 
 ## UML
-![](https://www.dofactory.com/net/facade-design-pattern)
+![](https://www.dofactory.com/images/diagrams/net/facade.gif)
 
 
 ## Opis diagramu
