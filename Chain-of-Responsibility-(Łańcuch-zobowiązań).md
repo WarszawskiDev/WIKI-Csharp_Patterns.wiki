@@ -21,13 +21,13 @@
 ## Przykłady zastosowania
 > * Rozpatrzmy drzewo dokumentu (DOM). Każdy element może mieć elementy - dzieci, oraz ma swój element - rodzica w którym się zawiera (poza elementem głównym - rootem). Użytkownik klika na któryś z elementów w drzewie. Jest to zarówno kliknięcie na ten element, jak i na elementy w których się znajduje ten element (rodziców - ponieważ znajdują się pod klikniętym elementem i kliknięcie może również dotyczyć ich). Elementy mogą mieć handler dla zdarzenia click - lub nie. Jeżeli obiekt posiada handler, obsługuje kliknięcie, i propagacja się kończy. Jeżeli handler uzna, że nie jest w stanie obsłużyć zdarzenia i zostanie wywołana odpowiednia metoda powodująca propagację wyżej, lub jeżeli obiekt nie posiada handlera, zdarzenie jest propagowane do rodzica klikniętego elementu. Cykl się powtarza dla rodzica - znowu, jeżeli potrafi on obsłużyć zdarzenie to propagacja się kończy, jeżeli nie, zdarzenie jest propagowane wyżej i wyżej, tak długo aż któryś z obiektów je obsłuży, lub propagacja osiągnie root element.
 
-##Zalety:
+## Zalety:
 > * elementy łańcucha mogą być dynamicznie dodawane i usuwane w trakcie działania programu
 > * zmniejszenie liczby zależności między nadawcą a odbiorcami
 > * implementacja pojedynczej procedury nie musi znać struktury łańcucha oraz innych procedur
 
 
-##Wady
+## Wady
 > * Wzorzec nie gwarantuje, że każde żądanie zostanie obsłużone
 > * Śledzenie i debugowanie pracy działania łańcucha może być trudne
 
