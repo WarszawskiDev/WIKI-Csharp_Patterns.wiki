@@ -24,4 +24,14 @@
 > * **Pyłek** (obiektowy)
 
 ### Wzorce czynnościowe/operacyjne
-> * **Adapter** (klasowy oraz obiektowy)
+> * **Łańcuch zobowiązań** (obiektowy
+> * **Polecenie** (obiektowy
+> * **Interpreter** (obiektowy
+> * **Iterator** (obiektowy
+> * **Mediator** (obiektowy
+> * **Pamiątka/Memento** (obiektowy
+> * **Metoda szablonowa** (obiektowy
+> * **Obserwator** (obiektowy
+> * **Stan** (obiektowy
+> * **Strategia** (obiektowy
+> * **Visitor** (obiektowy
