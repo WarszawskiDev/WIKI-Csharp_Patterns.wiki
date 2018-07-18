@@ -57,3 +57,17 @@
 > * **[Pula wątków]()**
 > * **[Pamięć dla wątków]()**
 > * **[Reaktor]()**
+
+## Wzorce odwzorowania O-R
+> opisują (między innymi) wymianę danych pomiędzy warstwą danych a warstwą logiki biznesowej
+
+> * **[Leniwa inicjalizacja](https://pl.wikipedia.org/wiki/Leniwe_inicjowanie_(wzorzec_projektowy))** - ogólnie lazy loading/inicialization i wszystko co lazy
+
+# Pozostałe wzorce
+***
+
+
+
+# Antywzorce
+***
+> [Lista](https://pl.wikipedia.org/wiki/Antywzorzec_projektowy)
