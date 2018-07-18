@@ -25,7 +25,7 @@
 
 
 ## Kiedy stosować?
-> * Jak potrzebujemy stworzyć "backup" jakiegoś obiektu
+> * Jak potrzebujemy stworzyć bezpieczny, niemodyfikowalny "backup" jakiegoś obiektu
 
 
 ## Używany
