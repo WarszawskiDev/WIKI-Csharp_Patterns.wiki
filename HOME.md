@@ -70,4 +70,6 @@
 
 # Antywzorce
 ***
-> [Lista](https://pl.wikipedia.org/wiki/Antywzorzec_projektowy)
+> Opisują czego nie robić w kodzie
+
+> [Lista antywzorców z wyjaśnieniami](https://pl.wikipedia.org/wiki/Antywzorzec_projektowy)
