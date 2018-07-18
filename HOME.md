@@ -10,10 +10,10 @@
 
 ### Wzorce kreacyjne
 > * **[Budowniczy/Builder](https://github.com/WarszawskiDev/Csharp_Patterns/wiki/Builder-(Budowniczy))** (obiektowy)
-> * **Fabryka abstrakcyjna** (obiektowy)
-> * **Metoda wytwórcza** (obiektowy)
-> * **Prototyp** (obiektowy)
-> * **Singleton** (obiektowy)
+> * **[https://github.com/WarszawskiDev/Csharp_Patterns/wiki/Abstract-Factory-(Fabryka-abstrakcyjna)---TO-DO](Fabryka Abstrakcyjna/Abstract factory)** (obiektowy)
+> * **[Factory Method/Metoda wytwórcza](https://github.com/WarszawskiDev/Csharp_Patterns/wiki/Factory-Method-(Metoda-wytw%C3%B3rcza))** (obiektowy)
+> * **[Prototype/Prototyp](https://github.com/WarszawskiDev/Csharp_Patterns/wiki/Prototype-(Prototyp))** (obiektowy)
+> * **[Singleton](https://github.com/WarszawskiDev/Csharp_Patterns/wiki/Singleton-(Singleton))** (obiektowy)
 
 ### Wzorce strukturalne
 > * **Adapter** (klasowy oraz obiektowy)
