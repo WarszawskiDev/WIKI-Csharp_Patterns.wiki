@@ -67,7 +67,7 @@
 ***
 
 
-## Katalog (Enterprise Application Architecture)
+## Katalog (of Enterprise Application Architecture)
 > * **[Spis](https://martinfowler.com/eaaCatalog/)** 
 
 # Antywzorce
