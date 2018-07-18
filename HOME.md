@@ -66,6 +66,12 @@
 # Pozostałe wzorce
 ***
 
+## Powszechnie stosowane
+> * **[Repository]()**
+> * **[IoC]()**
+> * **[IoC(DI)]()**
+> * **[UnitOfWork]()**
+> * ...
 
 ## Katalog (of Enterprise Application Architecture)
 > * **[Spis](https://martinfowler.com/eaaCatalog/)** 
