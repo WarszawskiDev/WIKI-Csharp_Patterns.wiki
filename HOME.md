@@ -1,3 +1,6 @@
+# Klasyfikacja podstawowa
+***
+
 ## Podział wzorców projektowych
 
 > * **Creational** (kreacyjne/konstrukcyjne) - opisujące proces tworzenia nowych obiektów; ich zadaniem jest tworzenie, inicjalizacja oraz konfiguracja obiektów, klas oraz innych typów danych
@@ -36,3 +39,21 @@
 > * **[State/Stan](https://github.com/WarszawskiDev/Csharp_Patterns/wiki/State-(Stan))** (obiektowy)
 > * **[Strategy/Strategia](https://github.com/WarszawskiDev/Csharp_Patterns/wiki/Strategy-(Strategia))** (obiektowy)
 > * **[Visitor/Wizytator](https://github.com/WarszawskiDev/Csharp_Patterns/wiki/Visitor-(Odwiedzaj%C4%85cy-wizytor)-TO-DO)** (obiektowy)
+
+# Klasyfikacja rozszerzona
+***
+
+## Wzorce współbieżności
+> definiują sposoby współdziałania wielu obiektów, wątków lub procesów; zaliczany do nich
+
+> * **[Active object/Aktywny obiekt](https://pl.wikipedia.org/wiki/Active_object)**
+> * **[Asynchroniczne sterowanie przez zdarzenia](brak)**
+> * **[Udaremnianie (rozgraniczanie)](brak)**
+> * **[Blokada z podwójnym zatwierdzaniem](https://pl.wikipedia.org/wiki/Blokada_z_podw%C3%B3jnym_zatwierdzeniem_(wzorzec_projektowy))**
+> * **[Ochraniane wstrzymywanie]()**
+> * **[Obiekt monitorujący]()**
+> * **[Blokada zapisu i odczytu]()**
+> * **[Zarządca procesów]()**
+> * **[Pula wątków]()**
+> * **[Pamięć dla wątków]()**
+> * **[Reaktor]()**
