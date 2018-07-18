@@ -2,7 +2,7 @@
 Wzorzec strukturalny
 
 ## Definicja
-> Fasada wystawia interfejs to zestawu interfejsów w systemie. Pozwala na wywołanie wielu metod podsystemu jedną metodą nadsystemu
+> Fasada wystawia interfejs do zestawu interfejsów w systemie. Pozwala na wywołanie wielu metod podsystemu jedną metodą nadsystemu
 
 
 ## UML
