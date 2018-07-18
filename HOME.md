@@ -1,5 +1,4 @@
 ## Podział wzorców projektowych
-***
 
 > * **Creational** (kreacyjne/konstrukcyjne) - opisujące proces tworzenia nowych obiektów; ich zadaniem jest tworzenie, inicjalizacja oraz konfiguracja obiektów, klas oraz innych typów danych
 > * **Structural** (strukturalne) - opisujące statyczne związki pomiędzy klasami
@@ -10,7 +9,7 @@
 > * **obiektowe** - opisujące dynamiczne związki pomiędzy obiektami
 
 ### Wzorce kreacyjne
-> * **Budowniczy** (obiektowy)
+> * **[Budowniczy/Builder](https://github.com/WarszawskiDev/Csharp_Patterns/wiki/Builder-(Budowniczy))** (obiektowy)
 > * **Fabryka abstrakcyjna** (obiektowy)
 > * **Metoda wytwórcza** (obiektowy)
 > * **Prototyp** (obiektowy)
