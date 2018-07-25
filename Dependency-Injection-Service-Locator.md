@@ -22,6 +22,6 @@
 * Generalnie niszczy całe założenie DI jakim jest - wstrzykuj zależności JAWNIE
 
 wygląda tak:
-> --public Foo() {
-> ----this.bar = ServiceLocator.Resolve<Bar>();
-> --}
+> * --public Foo() {
+> * ----this.bar = ServiceLocator.Resolve<Bar>();
+> * --}
